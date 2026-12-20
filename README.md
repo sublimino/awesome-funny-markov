@@ -30,6 +30,7 @@ Looking for more information on Markov Chains? Try [Awesome Machine Learning](ht
 - [Jon Skeet bot](https://stackoverflow.blog/2018/01/15/thanks-million-jon-skeet/) - Stack Overflow's homage to their greatest ever user, Jon Skeet.
 - [StackExchange Simulator](https://se-simulator.lw1.at/) - Random question and answers based on the StackOverflow/StackExchange data dumps.
 - [4chan Text Generator](https://github.com/02sh/4chanMarkovText) - With sample inputs for /biz/ /pol/ /b/ /fit/ (NSFW).
+- [yoio](https://yoio.is-a.bot) - Brazilian Android chatbot with no AI or LLM; its YIO-3 Markov engine learns words from conversation and mounts its replies, dry satire included. Source: https://github.com/bitchballout/yoio-bot
 
 ## Twitter
 
